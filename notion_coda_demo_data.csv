@@ -1,0 +1,5 @@
+﻿Client ID,Name,Status,Budget
+C001,Компанія А,Lead,1200
+C002,,Active,2500
+C002,Компанія Б,Wrong Status,не число
+C004,Компанія В,,99999
